@@ -41,4 +41,4 @@ Book data is stored in a JavaScript array.
 No database is required.
 
 ## Author
-Maneesha Rajeev
+MANEESHA RAJEEV
